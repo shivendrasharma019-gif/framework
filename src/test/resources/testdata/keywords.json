@@ -1,0 +1,39 @@
+{
+  "LoginTest": [
+    {
+      "stepNo": 1,
+      "keyword": "open",
+      "locatorType": "",
+      "locatorValue": "",
+      "value": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"
+    },
+    {
+      "stepNo": 2,
+      "keyword": "type",
+      "locatorType": "name",
+      "locatorValue": "username",
+      "value": "Admin"
+    },
+    {
+      "stepNo": 3,
+      "keyword": "type",
+      "locatorType": "name",
+      "locatorValue": "password",
+      "value": "admin123"
+    },
+    {
+      "stepNo": 4,
+      "keyword": "click",
+      "locatorType": "xpath",
+      "locatorValue": "//button[@type='submit']",
+      "value": ""
+    },
+    {
+      "stepNo": 5,
+      "keyword": "verify_title",
+      "locatorType": "",
+      "locatorValue": "",
+      "value": "OrangeHRM"
+    }
+  ]
+}
